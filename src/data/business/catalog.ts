@@ -1,0 +1,223 @@
+export interface CatalogItem {
+  id: string;
+  name: string;
+  category: string;
+  price: number;
+  area: number;
+  rooms: number;
+  bathrooms: number;
+  floors: number;
+  material: string;
+  foundation: string;
+  heating: string;
+  insulation: string;
+  warranty: number;
+  constructionTime: number;
+  description: string;
+  features: string[];
+}
+
+export const CATALOG_DATA: CatalogItem[] = [
+  {
+    id: "KD-001",
+    name: "Каркасный дом «Уют»",
+    category: "Каркасные дома",
+    price: 1200000,
+    area: 80,
+    rooms: 2,
+    bathrooms: 1,
+    floors: 1,
+    material: "Клееный брус, каркасная технология",
+    foundation: "Ленточный железобетонный",
+    heating: "Электрическое отопление",
+    insulation: "Минеральная вата 150мм",
+    warranty: 10,
+    constructionTime: 45,
+    description: "Компактный и уютный каркасный дом для небольшой семьи",
+    features: [
+      "Энергоэффективная конструкция",
+      "Современные материалы",
+      "Быстрое строительство",
+      "Экологичность",
+    ],
+  },
+  {
+    id: "KD-002",
+    name: "Каркасный дом «Комфорт»",
+    category: "Каркасные дома",
+    price: 1800000,
+    area: 120,
+    rooms: 3,
+    bathrooms: 2,
+    floors: 1,
+    material: "Клееный брус, каркасная технология",
+    foundation: "Ленточный железобетонный",
+    heating: "Газовое отопление + теплые полы",
+    insulation: "Минеральная вата 200мм",
+    warranty: 12,
+    constructionTime: 60,
+    description: "Просторный одноэтажный дом с современной планировкой",
+    features: [
+      "Большая гостиная-кухня",
+      "Отдельная спальня",
+      "Два санузла",
+      "Террасная доска",
+    ],
+  },
+  {
+    id: "BR-001",
+    name: "Дом из бруса «Русский стиль»",
+    category: "Дома из бруса",
+    price: 2500000,
+    area: 150,
+    rooms: 4,
+    bathrooms: 2,
+    floors: 2,
+    material: "Профилированный брус 200х200мм",
+    foundation: "Ленточный железобетонный с утеплением",
+    heating: "Газовое отопление + камин",
+    insulation: "Джутовый межвенцовый утеплитель",
+    warranty: 15,
+    constructionTime: 75,
+    description: "Классический двухэтажный дом из бруса в русском стиле",
+    features: [
+      "Натуральная древесина",
+      "Традиционная технология",
+      "Экологичность",
+      "Долговечность",
+    ],
+  },
+  {
+    id: "BR-002",
+    name: "Дом из бруса «Северный»",
+    category: "Дома из бруса",
+    price: 3200000,
+    area: 180,
+    rooms: 5,
+    bathrooms: 3,
+    floors: 2,
+    material: "Клееный брус 240х240мм",
+    foundation: "Монолитная плита с утеплением",
+    heating: "Газовое отопление + теплые полы + камин",
+    insulation: "Межвенцовый утеплитель + дополнительное утепление",
+    warranty: 20,
+    constructionTime: 90,
+    description: "Премиальный дом из клееного бруса с увеличенной площадью",
+    features: [
+      "Большая гостиная с камином",
+      "Мастер-спальня с гардеробной",
+      "Кабинет",
+      "Сауна",
+    ],
+  },
+  {
+    id: "KR-001",
+    name: "Кирпичный дом «Классик»",
+    category: "Кирпичные дома",
+    price: 4500000,
+    area: 200,
+    rooms: 5,
+    bathrooms: 3,
+    floors: 2,
+    material: "Керамический кирпич + газобетон",
+    foundation: "Монолитная плита армированная",
+    heating: "Газовое отопление + теплые полы во всех комнатах",
+    insulation: "Минеральная вата 200мм + штукатурка",
+    warranty: 25,
+    constructionTime: 120,
+    description: "Надежный кирпичный дом с классической архитектурой",
+    features: [
+      "Высокая прочность",
+      "Отличная теплоизоляция",
+      "Звукоизоляция",
+      "Престижный внешний вид",
+    ],
+  },
+  {
+    id: "KR-002",
+    name: "Кирпичный дом «Премиум»",
+    category: "Кирпичные дома",
+    price: 6800000,
+    area: 300,
+    rooms: 7,
+    bathrooms: 4,
+    floors: 2,
+    material: "Клинкерный кирпич + газобетон",
+    foundation: "Монолитная плита с цокольным этажом",
+    heating: "Газовое отопление + теплые полы + система климат-контроля",
+    insulation: "Комплексная теплоизоляция + вентилируемый фасад",
+    warranty: 30,
+    constructionTime: 150,
+    description: "Роскошный кирпичный дом премиум-класса",
+    features: [
+      "Цокольный этаж",
+      "Встроенный гараж",
+      "Панорамные окна",
+      "Система «умный дом»",
+    ],
+  },
+  {
+    id: "MD-001",
+    name: "Модульный дом «Мобильный»",
+    category: "Модульные дома",
+    price: 800000,
+    area: 60,
+    rooms: 2,
+    bathrooms: 1,
+    floors: 1,
+    material: "Сэндвич-панели + металлокаркас",
+    foundation: "Винтовые сваи",
+    heating: "Электрическое отопление",
+    insulation: "Пенополиуретан 100мм",
+    warranty: 8,
+    constructionTime: 21,
+    description: "Быстровозводимый модульный дом для временного проживания",
+    features: [
+      "Быстрая установка",
+      "Мобильность",
+      "Доступная цена",
+      "Полная готовность к проживанию",
+    ],
+  },
+  {
+    id: "MD-002",
+    name: "Модульный дом «Дачный»",
+    category: "Модульные дома",
+    price: 1400000,
+    area: 100,
+    rooms: 3,
+    bathrooms: 2,
+    floors: 1,
+    material: "Улучшенные сэндвич-панели + стальной каркас",
+    foundation: "Винтовые сваи + ростверк",
+    heating: "Комбинированное (электро + газ)",
+    insulation: "Пенополиуретан 150мм",
+    warranty: 10,
+    constructionTime: 35,
+    description: "Комфортный модульный дом для круглогодичного проживания",
+    features: [
+      "Улучшенная теплоизоляция",
+      "Возможность расширения",
+      "Современная отделка",
+      "Энергоэффективность",
+    ],
+  },
+];
+
+export const CATALOG_METADATA = {
+  title: "Каталог домов ДомВектор",
+  description:
+    "Полный каталог проектов домов с техническими характеристиками и ценами",
+  version: "2025.1",
+  lastUpdated: new Date().toLocaleDateString("ru-RU"),
+  totalItems: CATALOG_DATA.length,
+  categories: Array.from(new Set(CATALOG_DATA.map((item) => item.category))),
+  priceRange: {
+    min: Math.min(...CATALOG_DATA.map((item) => item.price)),
+    max: Math.max(...CATALOG_DATA.map((item) => item.price)),
+  },
+  areaRange: {
+    min: Math.min(...CATALOG_DATA.map((item) => item.area)),
+    max: Math.max(...CATALOG_DATA.map((item) => item.area)),
+  },
+};
