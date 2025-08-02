@@ -125,6 +125,10 @@ export default function CalculatorPage() {
                 <motion.button
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
+                  onClick={() => {
+                    const event = new CustomEvent("openOrderModal");
+                    window.dispatchEvent(event);
+                  }}
                   className="mt-6 bg-[#F2C14E] text-[#1B3A2B] px-8 py-4 rounded-2xl font-bold hover:bg-[#e6b93c] transition-colors flex items-center gap-3"
                 >
                   Заказать консультацию

@@ -126,21 +126,31 @@ export const HeroSection = () => {
             >
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center lg:justify-start">
                 <motion.button
-                  whileHover={{ scale: 1.05, y: -2 }}
+                  whileHover={{
+                    scale: 1.05,
+                    y: -2,
+                    skewX: 0,
+                  }}
                   whileTap={{ scale: 0.95 }}
+                  initial={{ skewX: -10 }}
+                  animate={{ skewX: -10 }}
+                  transition={{
+                    type: "spring",
+                    stiffness: 300,
+                    damping: 20,
+                  }}
                   onClick={handleOrderClick}
-                  className="group relative px-6 sm:px-8 py-3 sm:py-4 bg-gradient-to-r from-[#F2C14E] to-[#ffd700] text-black font-bold rounded-none skew-x-[-10deg] transform hover:skew-x-0 transition-all duration-300 shadow-2xl hover:shadow-[#F2C14E]/50 text-sm sm:text-base"
+                  className="group relative px-6 sm:px-8 py-3 sm:py-4 bg-gradient-to-r from-[#F2C14E] to-[#ffd700] text-black font-bold rounded-none shadow-2xl hover:shadow-[#F2C14E]/50 text-sm sm:text-base"
                 >
-                  <span className="flex items-center justify-center space-x-2 skew-x-[10deg] group-hover:skew-x-0 transition-transform">
+                  <div className="flex items-center justify-center space-x-2 transform skew-x-[10deg] group-hover:skew-x-0 transition-transform duration-300">
                     <span className="hidden sm:inline">ЗАКАЗАТЬ ДОМ МЕЧТЫ</span>
                     <span className="sm:hidden">ЗАКАЗАТЬ ДОМ</span>
                     <ArrowRight className="h-4 w-4 sm:h-5 sm:w-5 group-hover:translate-x-1 transition-transform" />
-                  </span>
+                  </div>
                   <div className="absolute inset-0 bg-gradient-to-r from-white/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
                 </motion.button>
 
                 <motion.button
-                  whileHover={{ scale: 1.05, y: -2 }}
                   whileTap={{ scale: 0.95 }}
                   onClick={handlePortfolioClick}
                   className="group px-6 sm:px-8 py-3 sm:py-4 border-2 border-[#F2C14E] text-[#F2C14E] font-bold hover:bg-[#F2C14E] hover:text-black transition-all duration-300 relative overflow-hidden text-sm sm:text-base"

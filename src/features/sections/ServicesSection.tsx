@@ -63,18 +63,6 @@ export const ServicesSection = () => {
                     <p className="text-[#4E6E5D] leading-relaxed group-hover:text-white/90 transition-colors duration-500">
                       {service.description}
                     </p>
-
-                    <motion.div
-                      initial={{ x: -10, opacity: 0 }}
-                      whileHover={{ x: 0, opacity: 1 }}
-                      className="absolute bottom-6 right-6 w-8 h-8 bg-[#F2C14E] rounded-full flex items-center justify-center group-hover:bg-white transition-colors duration-500"
-                    >
-                      <motion.div
-                        animate={{ x: [0, 4, 0] }}
-                        transition={{ duration: 1.5, repeat: Infinity }}
-                        className="w-4 h-4 border-r-2 border-b-2 border-[#1B3A2B] transform rotate-[-45deg]"
-                      />
-                    </motion.div>
                   </div>
                 </div>
               </motion.div>

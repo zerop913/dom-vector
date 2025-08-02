@@ -528,6 +528,10 @@ const CalculatorSection: React.FC = () => {
                       <motion.button
                         whileHover={{ scale: 1.05 }}
                         whileTap={{ scale: 0.95 }}
+                        onClick={() => {
+                          const event = new CustomEvent("openOrderModal");
+                          window.dispatchEvent(event);
+                        }}
                         className="w-full bg-[#F2C14E] text-[#1B3A2B] px-6 py-4 rounded-2xl font-bold text-lg hover:bg-[#e6b93c] transition-colors flex items-center justify-center gap-3 shadow-lg"
                       >
                         Заказать проект
